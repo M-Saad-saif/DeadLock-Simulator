@@ -80,7 +80,7 @@ const RAGEdge = ({
           }`}
         >
           <span className="text-[9px] uppercase tracking-wider text-[#475569]">
-            {edgeType === "allocation" ? "Alloc" : "Req"}
+            {edgeType === "allocation" ? "Alloc/hold" : "Req/wait"}
           </span>
           <span className="font-bold text-[#0f172a]">{instances}</span>
 

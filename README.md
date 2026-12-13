@@ -3,7 +3,7 @@
 > **Course:** Operating Systems  
 > **Core Concepts:** Process Synchronization, Resource Allocation Graphs (RAG), Banker's Safety & Deadlock Detection, Coffman Conditions, Heuristic Kernel Recovery  
 > **Design Philosophy:** Engineered precision workstation aesthetic adhering to [`taste-skill`](https://github.com/Leonxlnx/taste-skill) principles (Zero generic AI gradients, authentic terminal/kernel typography, tactile controls, and high-contrast diagnostic indicators).  
-> **Tech Stack:** React 19, JavaScript (JSX), `@xyflow/react`, Tailwind CSS v4, JetBrains Mono, Inter.
+> **Tech Stack:** React 19, JavaScript (JSX), `@xyflow/react`, Tailwind CSS v4, JetBrains Mono, Inter.  
 
 ---
 

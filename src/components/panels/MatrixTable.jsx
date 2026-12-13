@@ -47,7 +47,7 @@ export default function MatrixTable({ matrices }) {
                 : 'text-[#64748b] hover:text-[#475569]'
             }`}
           >
-            Alloc (A)
+            Alloc/hold (A)
           </button>
           <button
             onClick={() => setActiveTab('request')}

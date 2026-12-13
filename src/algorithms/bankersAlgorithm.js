@@ -123,11 +123,10 @@ export function runDeadlockDetection(matrices) {
     title: "Initialization (Work & Finish Vectors)",
     work: [...work],
     finish: [...finish],
-    details: `Work initialized to Available: [${work.join(", ")}]. ${
-      initialFinishes.length > 0
+    details: `Work initialized to Available: [${work.join(", ")}]. ${initialFinishes.length > 0
         ? `Processes holding 0 resources marked completed: {${initialFinishes.join(", ")}}`
         : "All processes currently hold at least one resource."
-    }`,
+      }`,
   });
 
   const executionSequence = [];
