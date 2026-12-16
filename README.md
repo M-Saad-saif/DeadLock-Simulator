@@ -51,7 +51,7 @@ This project has been redesigned to eliminate generic "AI-generated slop" (overu
 ```
 deadlock-simulator/
 ├── .skills/taste-skill/SKILL.md     # Installed taste-skill design rules
-├── run.bat                          # Double-click launcher
+├── start.bat                          # Double-click launcher
 ├── vite.config.js                   # Vite config
 ├── package.json                     # Clean dependency manifest
 ├── src/
